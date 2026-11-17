@@ -27,10 +27,10 @@ color:#666;font-size:.9rem}
 <body>
 
 <h1>سياسة الخصوصية — مرصد</h1>
-<p class="updated">آخر تحديث: 5 تشرين الثاني 2026</p>
+<p class="updated">آخر تحديث: 17 تشرين الثاني 2026</p>
 
 <div class="box">
-مرصد تطبيق لتنظيم المصاريف الشخصية. هذه الصفحة تشرح ما نجمعه،
+مرصد تطبيق لتنظيم المصاريف الشخصية وحسابات المشاريع الصغيرة. هذه الصفحة تشرح ما نجمعه،
 ولماذا، وما لا نجمعه.
 </div>
 
@@ -44,8 +44,12 @@ color:#666;font-size:.9rem}
 <tr><td>معاملاتك المالية: المبالغ والتصنيفات والتواريخ وأسماء المحلات
 والملاحظات</td>
 <td>حفظها ومزامنتها بين أجهزتك</td></tr>
-<tr><td>ميزانياتك ومصادر دخلك واشتراكاتك</td>
+<tr><td>ميزانياتك ومصادر دخلك واشتراكاتك وخطة الحواشة وإيداعاتها</td>
 <td>نفس السبب</td></tr>
+<tr><td>بيانات حساب المنشأة إن استعملته: اسم منشأتك ورقمها الضريبي وهاتفها
+وعنوانها، وأسماء عملائك ومورّديك كما تكتبها، والفواتير وبنودها ودفعاتها،
+والتحويلات بين المنشأة وحسابك الشخصي</td>
+<td>إصدار فواتيرك ومتابعتها ومزامنتها بين أجهزتك</td></tr>
 <tr><td>إعداداتك: اللغة والعملة والمنطقة</td>
 <td>لتظهر كما ضبطتها على أي جهاز</td></tr>
 <tr><td>حالة اشتراكك: نشط أو تجريبي أو منتهٍ، وتاريخ انتهائه</td>
@@ -63,7 +67,7 @@ color:#666;font-size:.9rem}
 <ul>
 <li>لا نربط حسابك البنكي ولا بطاقاتك، ولا نصل إليها بأي شكل</li>
 <li>لا نجمع موقعك</li>
-<li>لا نجمع جهات اتصالك</li>
+<li>لا نصل إلى جهات اتصال هاتفك. أسماء العملاء والمورّدين هي فقط ما تكتبه أنت داخل التطبيق</li>
 <li>لا نستخدم أي أدوات تحليلات أو تتبّع إعلاني، ولا نجمع معرّف الإعلانات</li>
 <li>لا نبيع بياناتك ولا نشاركها مع أي جهة لأغراض تسويقية</li>
 </ul>
@@ -82,12 +86,33 @@ color:#666;font-size:.9rem}
 الاتصال بين التطبيق والخادم مشفّر بالكامل.
 </p>
 
-<h2>صور الفواتير</h2>
+<h2>صور الفواتير وقراءتها</h2>
 
 <p>
-الصور التي تلتقطها تبقى على جهازك وحده ولا تُرفع لأي خادم. تُحذف
-تلقائياً بعد المدة التي تختارها في الإعدادات، باستثناء المرتبطة
-بكفالة لم تنتهِ.
+الصور التي تلتقطها تُحفظ على جهازك، ولا تُرفع للمزامنة ولا تُحفظ على
+خوادمنا. تُحذف تلقائياً بعد المدة التي تختارها في الإعدادات، باستثناء
+المرتبطة بكفالة لم تنتهِ.
+</p>
+
+<p>
+إن طلبت من مرصد <strong>قراءة الفاتورة</strong> لتعبئة المبلغ والمحل
+والتاريخ تلقائياً، ووافقت على ذلك صراحةً في المرة الأولى، تُرسل صورة
+تلك الفاتورة وحدها، مع أسماء تصنيفاتك، عبر خادم مرصد إلى نموذج ذكاء
+اصطناعي تشغّله <a href="https://groq.com/privacy-policy/">Groq</a>.
+تُقرأ الصورة لحظياً ثم تُهمل: لا نحفظها نحن، ولا تحفظها Groq، ولا
+تُستخدم لتدريب أي نموذج. ما يعود هو الأرقام المقروءة فقط، وتراها وتعدّلها
+قبل أن تحفظ. يمكنك دائماً كتابة المبلغ بنفسك دون قراءة الفاتورة.
+</p>
+
+<h2>المساعد الاقتصادي</h2>
+
+<p>
+عند استعمال المساعد، وبعد موافقتك الصريحة، يُرسل ملخّص أرقام هذا الشهر
+(مجاميع التصنيفات، الميزانيات، الاشتراكات، الدخل المتوقّع، خطة الحواشة)
+عبر خادم مرصد إلى نموذج تشغّله Groq ليشرحها لك. لا تُرسل معاملاتك
+الفردية ولا ملاحظاتك ولا صورك ولا بريدك ولا أي شيء يعرّف بك، ولا يُحفظ
+الملخّص ولا يُستخدم لتدريب أي نموذج. يمكنك رؤية ما سيُرسل بالضبط من
+داخل التطبيق قبل الموافقة.
 </p>
 
 <h2>الأذونات</h2>
@@ -96,7 +121,7 @@ color:#666;font-size:.9rem}
 <tr><th>الإذن</th><th>الاستعمال</th></tr>
 <tr><td>الكاميرا</td><td>تصوير الفواتير فقط، ولا يُطلب إلا عند أول
 محاولة تصوير. يمكنك رفضه والتطبيق يعمل بالكامل بدونه</td></tr>
-<tr><td>الإنترنت</td><td>تسجيل الدخول والمزامنة</td></tr>
+<tr><td>الإنترنت</td><td>تسجيل الدخول والمزامنة، والمساعد وقراءة الفواتير عند طلبك</td></tr>
 <tr><td>الإشعارات</td><td>تذكيرات تضبطها أنت: موعد راتب، اشتراك على وشك
 التجديد، ميزانية قاربت على الانتهاء. يمكنك رفضه والتطبيق يعمل بدونه</td></tr>
 <tr><td>التشغيل بعد إعادة التشغيل</td><td>لإعادة ضبط تذكيراتك بعد إطفاء
@@ -163,7 +188,7 @@ color:#666;font-size:.9rem}
 <h1 dir="ltr" style="text-align:left">Privacy Policy — Marsad</h1>
 <div dir="ltr" style="text-align:left">
 
-<p class="updated">Last updated: 5 November 2026</p>
+<p class="updated">Last updated: 17 November 2026</p>
 
 <h2>What we collect</h2>
 <ul>
@@ -172,7 +197,11 @@ that way, or the address you register yourself if you sign in with an
 email and password</li>
 <li>Your transactions: amounts, categories, dates, merchant names
 and notes</li>
-<li>Your budgets, income sources and subscriptions</li>
+<li>Your budgets, income sources, subscriptions, and your savings plan (حواشة) with its deposits</li>
+<li>If you use the business account: your business name, tax number,
+phone and address, the client and supplier names you type in, your
+invoices with their lines and payments, and transfers between the
+business and your personal account</li>
 <li>Your settings: language, currency and region</li>
 <li>Your subscription state: active, trial or expired, and when it ends.
 It contains no payment details.</li>
@@ -188,7 +217,7 @@ holds it hashed, and we have no way to read it.
 <ul>
 <li>No bank or card connections of any kind</li>
 <li>No location</li>
-<li>No contacts</li>
+<li>No access to your phone's contacts. Client and supplier names are only what you type in the app</li>
 <li>No analytics or ad-tracking of any kind, and no advertising ID</li>
 <li>We never sell or share your data for marketing</li>
 </ul>
@@ -201,18 +230,39 @@ the sync. Rows are isolated per user, enforced by the database itself
 rather than by application code. All traffic is encrypted.
 </p>
 
-<h2>Receipt photos</h2>
+<h2>Receipt photos and receipt reading</h2>
 <p>
-Receipt photos stay on your device and are never uploaded. They are
-deleted automatically after the period you choose, except those linked
-to an unexpired warranty.
+Receipt photos are stored on your device; they are not synced or stored
+on our servers. They are deleted automatically after the period you
+choose, except those linked to an unexpired warranty.
+</p>
+<p>
+If you ask Marsad to <strong>read a receipt</strong> so the amount,
+shop and date fill in for you, and agree to it the first time, that one
+photo and your category names are sent through Marsad's server to an AI
+model run by <a href="https://groq.com/privacy-policy/">Groq</a>. The
+photo is read in real time and then discarded: neither we nor Groq keep
+it, and it is not used to train any model. Only the figures read come
+back, and you see and can change them before saving. You can always type
+the amount yourself instead.
+</p>
+
+<h2>The economic assistant</h2>
+<p>
+When you use the assistant, and after you explicitly agree, a summary of
+this month's figures (category totals, budgets, subscriptions, expected
+income, savings plan) is sent through Marsad's server to a model run by
+Groq, which explains them to you. Your individual transactions, notes,
+photos, email and anything that identifies you are never sent, and the
+summary is neither kept nor used to train any model. The app shows you
+exactly what will be sent before you agree.
 </p>
 
 <h2>Permissions</h2>
 <ul>
 <li><strong>Camera</strong> — for photographing receipts only, requested
 the first time you try. The app works fully without it.</li>
-<li><strong>Internet</strong> — for sign-in and sync.</li>
+<li><strong>Internet</strong> — for sign-in and sync, and for the assistant and receipt reading when you ask.</li>
 <li><strong>Notifications</strong> — for reminders you set yourself: a
 payday, a subscription about to renew, a budget running low. The app
 works without it.</li>
